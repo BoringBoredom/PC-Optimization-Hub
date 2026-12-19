@@ -157,7 +157,7 @@
 
 - ## Mouse
   - ### Information
-    - [Firmware design](https://xbabtech.com/blog/firmware/)
+    - [Mouse design](https://xbabtech.com/blog/)
   - ### Reviews
     - [TechPowerUp](https://www.techpowerup.com/review/?category=Mice&manufacturer=&pp=50&order=date)
     - [EYEJOKER DB](https://eyejokerdb.com/en/benchmarks/mouse)
